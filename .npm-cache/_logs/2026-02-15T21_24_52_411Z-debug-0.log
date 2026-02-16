@@ -1,0 +1,58 @@
+0 verbose cli /Users/hsinh016/node-v20.9.0-darwin-x64/bin/node /Users/hsinh016/node-v20.9.0-darwin-x64/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.1.0
+2 info using node@v20.9.0
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 2ms
+5 timing config:load:file:/Users/hsinh016/node-v20.9.0-darwin-x64/lib/node_modules/npm/npmrc Completed in 2ms
+6 timing config:load:builtin Completed in 3ms
+7 timing config:load:cli Completed in 2ms
+8 timing config:load:env Completed in 1ms
+9 timing config:load:file:/Users/hsinh016/Downloads/excel-checker/.npmrc Completed in 1ms
+10 timing config:load:project Completed in 6ms
+11 timing config:load:file:/Users/hsinh016/.npmrc Completed in 1ms
+12 timing config:load:user Completed in 2ms
+13 timing config:load:file:/Users/hsinh016/node-v20.9.0-darwin-x64/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 17ms
+17 timing npm:load:configload Completed in 17ms
+18 timing config:load:flatten Completed in 3ms
+19 timing npm:load:mkdirpcache Completed in 1ms
+20 timing npm:load:mkdirplogs Completed in 0ms
+21 verbose title npm exec shadcn-ui@latest init
+22 verbose argv "exec" "--" "shadcn-ui@latest" "init"
+23 timing npm:load:setTitle Completed in 8ms
+24 timing npm:load:display Completed in 1ms
+25 verbose logfile logs-max:10 dir:/Users/hsinh016/Downloads/excel-checker/.npm-cache/_logs/2026-02-15T21_24_52_411Z-
+26 verbose logfile /Users/hsinh016/Downloads/excel-checker/.npm-cache/_logs/2026-02-15T21_24_52_411Z-debug-0.log
+27 timing npm:load:logFile Completed in 11ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 53ms
+31 silly logfile done cleaning log files
+32 timing arborist:ctor Completed in 0ms
+33 timing arborist:ctor Completed in 1ms
+34 http fetch GET 200 https://registry.npmjs.org/shadcn-ui 328ms (cache miss)
+35 timing arborist:ctor Completed in 1ms
+36 timing arborist:ctor Completed in 0ms
+37 timing command:exec Completed in 2784ms
+38 verbose stack Error: canceled
+38 verbose stack     at Interface.<anonymous> (/Users/hsinh016/node-v20.9.0-darwin-x64/lib/node_modules/npm/node_modules/read/lib/read.js:79:15)
+38 verbose stack     at Interface.emit (node:events:514:28)
+38 verbose stack     at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1125:18)
+38 verbose stack     at ReadStream.onkeypress (node:internal/readline/interface:264:20)
+38 verbose stack     at ReadStream.emit (node:events:514:28)
+38 verbose stack     at emitKeys (node:internal/readline/utils:371:14)
+38 verbose stack     at emitKeys.next (<anonymous>)
+38 verbose stack     at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+38 verbose stack     at ReadStream.emit (node:events:514:28)
+38 verbose stack     at addChunk (node:internal/streams/readable:376:12)
+39 verbose cwd /Users/hsinh016/Downloads/excel-checker
+40 verbose Darwin 25.2.0
+41 verbose node v20.9.0
+42 verbose npm  v10.1.0
+43 error canceled
+44 verbose exit 1
+45 timing npm Completed in 2976ms
+46 verbose code 1
+47 error A complete log of this run can be found in: /Users/hsinh016/Downloads/excel-checker/.npm-cache/_logs/2026-02-15T21_24_52_411Z-debug-0.log

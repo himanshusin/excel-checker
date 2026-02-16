@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "brand_name": "DNV",
+    "description": "DNV Brand Identity Colors and Tokens"
+  },
+  "colors": {
+    "primary": {
+      "DEFAULT": "#003591",
+      "foreground": "#FFFFFF"
+    },
+    "secondary": {
+      "DEFAULT": "#91FFB4",
+      "foreground": "#003591"
+    },
+    "background": "#FFFFFF",
+    "surface": "#F4F4F4",
+    "surface2": "#EAEAEA",
+    "border": "#D1D5DB",
+    "text": {
+      "DEFAULT": "#1F2937",
+      "muted": "#6B7280",
+      "inverted": "#FFFFFF"
+    },
+    "accent": {
+      "sea_blue": "#003591",
+      "digi_green": "#91FFB4"
+    }
+  },
+  "typography": {
+    "font_family": "system-ui, sans-serif"
+  },
+  "ui": {
+    "border_radius": "0.5rem"
+  }
+}

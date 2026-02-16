@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* DNV Brand Colors - Light Theme */
+    --bg: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface2: #F3F5F7;
+    /* Light gray/blue tint for cards */
+    --surface3: #E1E6EB;
+    /* Slightly darker for headers/borders */
+    --border: #D1D5DB;
+    --border-hover: #9CA3AF;
+
+    --text: #003591;
+    /* Default text often dark blue in DNV or standard gray. Using DNV Sea Blue for headers/primary text */
+    --text-body: #1F2937;
+    /* Standard dark gray for body text for readability */
+    --text-dim: #6B7280;
+    --text-muted: #9CA3AF;
+
+    /* DNV Primary: Sea Blue */
+    --accent: #003591;
+    --accent-dim: #00266B;
+    --accent-glow: rgba(0, 53, 145, 0.1);
+
+    /* DNV Secondary/Action: Digi Green */
+    --green: #91FFB4;
+    /* Digi Green */
+    --green-dim: rgba(145, 255, 180, 0.2);
+
+    --red: #EF4444;
+    --red-dim: rgba(239, 68, 68, 0.1);
+    --amber: #F59E0B;
+    --amber-dim: rgba(245, 158, 11, 0.1);
+    --cyan: #06B6D4;
+    --purple: #8B5CF6;
+
+    /* Shadcn Mapping (Light Theme) */
+    --background: 0 0% 100%;
+    /* #FFFFFF */
+    --foreground: 215 28% 17%;
+    /* #1F2937 (Gray 900) */
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 17%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 17%;
+
+    /* Primary = Sea Blue */
+    --primary: 218 100% 28%;
+    /* #003591 converted to HSL approx: 218, 100%, 28% */
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary = Digi Green */
+    --secondary: 139 100% 78%;
+    /* #91FFB4 approx */
+    --secondary-foreground: 218 100% 28%;
+    /* Text on Green should be Sea Blue */
+
+    --muted: 210 40% 96%;
+    /* #F3F5F7 */
+    --muted-foreground: 215 16% 47%;
+
+    /* Map Shadcn 'accent' to DNV Primary (Sea Blue) to match our component usage */
+    --accent: 218 100% 28%;
+    /* #003591 */
+    --accent-foreground: 0 0% 100%;
+    /* White text on Blue bg */
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 218 100% 28%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+  }
+
+  /* Subtle grid background from prototype */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(108, 140, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(108, 140, 255, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+    z-index: 0;
+  }
+}
